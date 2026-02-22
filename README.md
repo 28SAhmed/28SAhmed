@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+👋 Hi, I’m Saad Ahmed.<br>
+👀 I’m interested in Hardware Desing and Verification.<br>
+🌱 I’m currently refining my RTL logic building and UVM concepts.<br>
+📫 How to reach me?<br>
+&nbsp; &nbsp; &nbsp; &nbsp; E-Mail me at: saad.inbox786@gmail.com<br>
+&nbsp; &nbsp; &nbsp; &nbsp; Message me on [LinkedIn](https://www.linkedin.com/in/saad-ahmed-oct28/)
+
 <!--
 **28SAhmed/28SAhmed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
